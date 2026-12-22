@@ -1,6 +1,6 @@
 # CalcForge production tracker
 
-Core phases passed: 1/7; active: 1/7; pending: 5/7. Full P00 acceptance still needs lockfile/licenses.
+Core phases passed 1/7; active 1/7; pending 5/7. P00 lockfile/license audit outstanding.
 
 | Phase | Status |
 |---|---|
@@ -13,13 +13,13 @@ Core phases passed: 1/7; active: 1/7; pending: 5/7. Full P00 acceptance still ne
 | P06 Android APK | Pending |
 
 ## P01 numbered steps
-1. Quantity: 126/120 checked.
+1. Quantity: 126 checked; 138 authored.
 2. Topic IDs: 18/18 checked.
-3. Per topic: 7/6 checked.
-4. Bilingual content: authored; linguistic review pending.
-5. Candidate CI: 126/126 checked.
-6. Diversity: pending.
-7. Grader: 252/252 initial variants checked; broader realistic traps pending.
-8. Bank: deterministic preview exporter authored; 378 expected records; CI pending; release bank not published.
+3. Per topic: minimum 7/6 checked.
+4. Bilingual content: linguistic review pending.
+5. Initial candidate CI: 126/126 checked; 12 additional pending.
+6. Diversity: four additional families authored; CI pending; broader coverage needed.
+7. Grader: 252/252 initial variants checked; realistic traps pending.
+8. Bank: 378 preview records checked; expanded candidates not integrated; release bank pending.
 
-4/8 complete, 3/8 partial, 1/8 pending. CI 51068952409: 35 Python and 3 Vitest passed, TypeScript/Vite passed. No APK.
+4/8 complete, 4/8 partial, 0/8 untouched (initial acceptance scope). CI 51069273660: 36 Python and 3 Vitest passed; TypeScript/Vite passed. No APK.
