@@ -1,3 +1,3 @@
-# Verification status
+# Verification
 
-CI 51070776402: 37 Python and 49 Vitest tests passed; build 1.75 s. Safe AST suite 46/46 passed. Added 20 answer-dispatch tests and CI artifact exports; pending CI. Interval support is single interval only; numerical comparison cannot prove global equivalence or domain equality. Release bank, browser E2E and Android APK remain outstanding.
+CI 51073550159: 106 tests passed (37 Python, 69 Vitest), build 1.61 s. First mobile practice vertical slice and Playwright test authored, CI pending. Uses generated preview bank, not certified release. No timer, persistence, complete game mode or APK. Browser test does not establish Android offline behavior.
