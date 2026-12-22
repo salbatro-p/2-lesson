@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "test": "vitest run src",
+    "test": "vitest run --exclude 'e2e/**' --exclude '**/node_modules/**' --exclude '**/dist/**'",
     "test:e2e": "playwright test"
   },
   "dependencies": {

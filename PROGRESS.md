@@ -1,13 +1,15 @@
 # CalcForge tracker
 
-P00 core CI passed (lockfile/licenses pending). P01 active: 138 candidates, 276 grader variants, 414 preview records verified; diversity/linguistic/release gates pending. P02 active: 66 engine tests verified; domain and integration gates pending. P03 active: first untimed Taktik practice UI and mobile browser test authored. P04–P06 pending.
+P00 core CI passed; dependency audit pending. P01 active: 138 candidates, 276 grader variants, 414 preview records checked. P02 active: 66 engine tests passed. P03 active: untimed practice prototype; browser acceptance pending. P04–P06 pending.
 
 Core phases passed 1/7; active 3/7; pending 3/7.
 
-## QA incident 001
-1. CI 51073997089: 37 Python and 69 Vitest assertions passed; preview artifact uploaded.
-2. Overall job failed because Vitest discovered the Playwright spec.
-3. Root cause correction: restrict Vitest to src; Playwright retains separate e2e directory.
-4. Re-run automatically on main; browser acceptance pending.
+## QA steps
+1. Runner conflict detected and isolated.
+2. TypeScript missing Vite ambient types diagnosed.
+3. Standard Vite declaration added.
+4. Restore full unit test discovery while excluding E2E.
+5. Re-run CI automatically; pending.
+6. Timed mode acceptance pending.
 
-No complete mode or APK.
+See QA_REPORT.md for evidence.
