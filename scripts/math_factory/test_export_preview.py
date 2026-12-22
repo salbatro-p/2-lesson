@@ -2,12 +2,12 @@ from collections import Counter
 from export_preview import build,serialize
 def test_preview():
     bank=build()
-    assert len(bank)==378
-    assert len({i["id"] for i in bank})==378
-    assert set(Counter(i["topic_id"] for i in bank).values())=={21}
+    assert len(bank)==414
+    assert len({i["id"] for i in bank})==414
+    assert set(Counter(i["topic_id"] for i in bank).values())=={21,30}
     grader=[i for i in bank if i["mode_tags"]==["grader"]]
-    assert len(grader)==252
-    assert sum(i["trap_data"]["has_trap"] for i in grader)==126
+    assert len(grader)==276
+    assert sum(i["trap_data"]["has_trap"] for i in grader)==138
     by_id={i["id"]:i for i in bank}
     for i in grader:
         prefix,num=i["id"].rsplit("_",1)

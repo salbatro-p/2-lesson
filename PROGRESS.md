@@ -13,13 +13,13 @@ Core phases passed 1/7; active 1/7; pending 5/7. P00 lockfile/license audit outs
 | P06 Android APK | Pending |
 
 ## P01 numbered steps
-1. Quantity: 126 checked; 138 authored.
+1. Quantity: 138/120 checked.
 2. Topic IDs: 18/18 checked.
 3. Per topic: minimum 7/6 checked.
 4. Bilingual content: linguistic review pending.
-5. Initial candidate CI: 126/126 checked; 12 additional pending.
-6. Diversity: four additional families authored; CI pending; broader coverage needed.
-7. Grader: 252/252 initial variants checked; realistic traps pending.
-8. Bank: 378 preview records checked; expanded candidates not integrated; release bank pending.
+5. Candidate CI: 138/138 checked.
+6. Diversity: four additional families checked; broader coverage pending.
+7. Grader: 252 previously checked; 276 authored including six new targeted chain/substitution traps; expanded CI pending.
+8. Bank: 378 previous preview records checked; expanded 414-record exporter authored; CI pending; release pending.
 
-4/8 complete, 4/8 partial, 0/8 untouched (initial acceptance scope). CI 51069273660: 36 Python and 3 Vitest passed; TypeScript/Vite passed. No APK.
+4/8 complete, 4/8 partial. CI 51069638677: 37 Python and 3 Vitest passed; TypeScript/Vite passed. No APK.

@@ -3,7 +3,7 @@ import json
 import hashlib
 from pathlib import Path
 from copy import deepcopy
-from generate_all import generate
+from diversity import diverse as generate
 from grader_all import variants
 from verify_bank import verify_structure
 def build():
