@@ -2,32 +2,30 @@
 
 Core phases passed 1/7; active 2/7; pending 4/7. P00 lockfile/license audit outstanding.
 
-| Phase | Status |
-|---|---|
-| P00 Architecture & Tooling | Core CI passed |
-| P01 SymPy Question Factory | Active; 414 preview records checked |
-| P02 Math Equivalence Engine | Active; safe AST evaluator authored |
-| P03 Mobile UI & Combat | Pending |
-| P04 Nemesis & Ironman | Pending |
-| P05 Professional QA | Pending |
-| P06 Android APK | Pending |
+P00 core CI passed; P01 active; P02 active; P03–P06 pending.
 
-## P01 numbered steps
+## P01 acceptance
 1. Quantity 138/120 checked.
 2. Topics 18/18 checked.
 3. Minimum per topic 7/6 checked.
-4. Bilingual linguistic review pending.
+4. Linguistic review pending.
 5. Candidate CI 138/138 checked.
 6. Diversity partial.
 7. Grader 276/276 checked; broader traps pending.
-8. Preview 414/414 checked; release pending.
+8. Preview 414/414 checked; release pending. CI preview artifact export added.
 
-## P02 numbered steps
-1. Safe AST allowlist evaluator authored; CI pending.
-2. Sample expression comparator authored; CI pending.
-3. Scalar/DNE and interval/convergence handling pending.
-4. Antiderivative comparison and domain handling pending.
-5. Adversarial tests: 46 authored, 0 confirmed of minimum 60.
-6. Integration and acceptance pending.
+## P02 acceptance
+1. Safe AST evaluator: 46 tests passed.
+2. Sample comparator: initial tests passed.
+3. Scalar/DNE/interval/convergence: implemented, CI pending.
+4. Antiderivative component-offset comparison: implemented, CI pending; numerical limitations remain.
+5. Adversarial/answer tests: 66 authored, 46 confirmed; target 60.
+6. Integration and final acceptance pending.
 
-CI 51070133910: 37 Python and 3 Vitest passed; production build passed. No APK.
+## Automated QA infrastructure
+1. Python and TypeScript CI: verified.
+2. Preview bank and web build artifact export: authored, pending CI.
+3. Browser/mobile E2E: pending.
+4. Android emulator and APK tests: pending.
+
+CI 51070776402: 37 Python and 49 Vitest passed; build passed. No APK.

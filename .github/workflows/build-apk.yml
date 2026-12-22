@@ -1,4 +1,4 @@
-name: Phase 0 contract checks
+name: CalcForge automated verification
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -12,9 +12,18 @@ jobs:
           python-version: "3.11"
       - run: pip install -r scripts/math_factory/requirements.txt
       - run: python -m pytest tests/test_contract.py scripts/math_factory/test_symbolic.py scripts/math_factory/test_generate_ibp.py scripts/math_factory/test_generate_candidates.py scripts/math_factory/test_generate_extended.py scripts/math_factory/test_generate_more.py scripts/math_factory/test_generate_all.py scripts/math_factory/test_grader_variants.py scripts/math_factory/test_grader_all.py scripts/math_factory/test_export_preview.py scripts/math_factory/test_diversity.py
+      - run: python scripts/math_factory/export_preview.py --output /tmp/calcforge-preview/bank.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-preview-bank
+          path: /tmp/calcforge-preview/bank.json
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
       - run: npm install --ignore-scripts
       - run: npm test
       - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web-build
+          path: dist/

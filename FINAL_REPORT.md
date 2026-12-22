@@ -1,3 +1,3 @@
 # Verification status
 
-CI 51070133910: 37 Python and 3 Vitest passed; production build 1.55 s. 138 candidates, 276 grader variants and 414 preview records checked. P02 safe AST evaluator and numerical sample comparator authored with 46 test cases, CI pending. Numerical sampling is not symbolic proof; domain handling and other answer types remain outstanding. P01 release not certified. No APK.
+CI 51070776402: 37 Python and 49 Vitest tests passed; build 1.75 s. Safe AST suite 46/46 passed. Added 20 answer-dispatch tests and CI artifact exports; pending CI. Interval support is single interval only; numerical comparison cannot prove global equivalence or domain equality. Release bank, browser E2E and Android APK remain outstanding.
