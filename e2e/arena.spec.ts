@@ -14,3 +14,4 @@ test('mobile practice, correct answer, next and Arabic',async({page})=>{
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
  await page.screenshot({path:'test-results/arena-ar.png',fullPage:true});
 });
+test('deadline expires without scoring',async({page})=>{await page.clock.install();await page.goto('/');await expect(page.getByRole('heading',{name:'Yöntemi seç'})).toBeVisible();await page.clock.fastForward(21000);await expect(page.getByRole('status')).toContainText('Süre doldu');await expect(page.getByTestId('score')).toHaveText('0');await page.getByRole('button',{name:'Sonraki'}).click();await expect(page.getByTestId('timer')).toHaveText('20 s');});

@@ -1,0 +1,12 @@
+import {it,expect} from 'vitest';
+import {startRound,settle,remaining} from './taktik';
+it('starts at 20 seconds',()=>expect(remaining(startRound(100),100)).toBe(20));
+it('uses elapsed time',()=>expect(remaining(startRound(100),10100)).toBe(10));
+it('expires exactly at deadline',()=>expect(settle(startRound(0),20000,true).result).toBe('timeout'));
+it('accepts before deadline',()=>expect(settle(startRound(0),19999,true).score).toBe(1));
+it('cannot double score',()=>{const r=settle(startRound(0),1,true);expect(settle(r,2,true)).toBe(r)});
+it('wrong answer resets streak',()=>expect(settle(startRound(0,3,3),1,false).streak).toBe(0));
+it('timeout resets streak',()=>expect(settle(startRound(0,3,3),20001,null).streak).toBe(0));
+it('tick before expiry does not settle',()=>{const r=startRound(0);expect(settle(r,1,null)).toBe(r)});
+it('next round preserves score',()=>expect(startRound(100,4,2).score).toBe(4));
+it('remaining never negative',()=>expect(remaining(startRound(0),99999)).toBe(0));

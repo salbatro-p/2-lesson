@@ -1,16 +1,14 @@
 # CalcForge tracker
 
-Core phases passed 1/7; active 3/7; pending 3/7.
+Core phases passed 1/7; active 3/7; pending 3/7. P00 core checks passed, audit pending. P01 414 preview records checked, release pending. P02 66 engine tests passed, domain/integration pending. P03 timed practice vertical slice authored. P04–P06 pending.
 
-P00 core CI passed; dependency audit pending. P01 active: 138 candidates, 276 grader variants, 414 preview records checked. P02 active: 66 engine tests passed. P03 active: untimed practice prototype; production web build passed; browser acceptance pending. P04–P06 pending.
+## P03 timed practice steps
+1. Deadline-based 20-second round: implemented.
+2. Correct/wrong/timeout state and duplicate-score prevention: implemented.
+3. Score and streak preservation: implemented.
+4. Turkish/Arabic timer and feedback: implemented.
+5. Ten unit tests and virtual-clock browser timeout test: authored.
+6. CI verification: pending.
+7. Complete mode acceptance (session design, balancing, persistence): pending.
 
-## QA acceptance steps
-1. Unit/browser discovery isolation: verified.
-2. Vite ambient types: verified.
-3. Full unit coverage restored: 69/69 verified.
-4. Production web build: verified 1.92 s.
-5. Chromium OS compatibility: runner pinned to Ubuntu 24.04; pending verification.
-6. Browser gameplay acceptance: pending.
-7. Timed mode: pending.
-
-4/7 complete, 1/7 partial, 2/7 pending. CI 51075543917 overall failed at browser installation. No APK.
+5/7 authored, 0/7 newly verified. Prior CI 51075543917: 106 tests passed, web build passed; browser install failed. Ubuntu correction CI 51075927775 running at time of edit.
