@@ -1,3 +1,3 @@
 # Verification status
 
-CI 51066649772: 30 Python tests passed, 3 Vitest tests passed, strict TypeScript and Vite build passed (1.71 s). 35 candidates verified. Expanded generator targets 63 candidates across nine topics; new CI pending. See PROGRESS.md. No release bank, trap variants, gameplay or APK yet.
+Latest confirmed CI 51066649772: 30 Python tests and 3 Vitest tests passed; TypeScript and Vite build passed. 35 candidates verified. 98 authored candidates across 14 topics; expanded CI pending. No release bank, gameplay or APK.
