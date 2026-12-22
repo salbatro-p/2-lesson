@@ -1,0 +1,3 @@
+# CalcForge architecture
+
+Python/SymPy factory → independent verifier → immutable JSON bank → Zod runtime gate → safe TypeScript AST verifier → five React game modes → Zustand versioned local persistence → Capacitor Android. Turkish, Arabic and dual display. No runtime network, accounts, ads, analytics, CDN, dynamic execution or Python in APK. All 18 curriculum topics and at least 120 verified questions required. Numerical sampling is not proof of symbolic equivalence. Explicit invalid C terms must be rejected; domain components checked separately. No phase is certified until actual checks pass. Autonomous execution authorized; unresolved blockers must be documented.
