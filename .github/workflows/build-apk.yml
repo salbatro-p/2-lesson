@@ -11,7 +11,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r scripts/math_factory/requirements.txt
-      - run: python -m pytest tests/test_contract.py scripts/math_factory/test_symbolic.py scripts/math_factory/test_generate_ibp.py scripts/math_factory/test_generate_candidates.py
+      - run: python -m pytest tests/test_contract.py scripts/math_factory/test_symbolic.py scripts/math_factory/test_generate_ibp.py scripts/math_factory/test_generate_candidates.py scripts/math_factory/test_generate_extended.py
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
