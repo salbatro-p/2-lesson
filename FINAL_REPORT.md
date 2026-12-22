@@ -1,3 +1,3 @@
 # Verification status
 
-CI 51074448383: 37 Python + 66 engine tests passed; overall failure TS2339 ImportMeta.env. Fixed Vite ambient types and restored full unit test discovery with E2E exclusion. Revalidation pending. Browser test not reached; no APK.
+CI 51075543917: 37 Python and 69 Vitest passed, production web build 1.92 s. Overall failure: Playwright Chromium unsupported on Ubuntu 26.04. Runner pinned to Ubuntu 24.04; revalidation pending. Browser gameplay test not reached. No APK.
