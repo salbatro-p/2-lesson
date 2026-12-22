@@ -1,3 +1,3 @@
 # Verification status
 
-CI 51067862506: 33 Python and 3 Vitest tests passed; TypeScript and Vite build passed (1.71 s). All 126 initial candidates passed current generator and structural checks. 14 new Mode C variants authored; CI pending. Separate grader variant format is provisional and must be integrated into the bank contract. No final bank, gameplay or APK.
+CI 51068627244: 34 Python tests and 3 Vitest tests passed; TypeScript and Vite build passed (1.41 s). 126 candidates and 14 initial grader variants checked. Expanded grader generator targets 252 variants; CI pending. Final-line perturbations are limited and do not constitute full error-category coverage. No immutable bank, gameplay or APK yet. See PROGRESS.md for numbered acceptance steps.
