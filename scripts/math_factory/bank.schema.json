@@ -1,0 +1,274 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^m[12]_[a-z_]+_[0-9]+$"
+      },
+      "course": {
+        "enum": [
+          "mat1",
+          "mat2"
+        ]
+      },
+      "topic_id": {
+        "enum": [
+          "m1_precalc",
+          "m1_limits",
+          "m1_deriv_core",
+          "m1_lhopital",
+          "m1_related_rates",
+          "m1_extrema_mvt",
+          "m1_optimization",
+          "m1_integrals_intro",
+          "m2_sub",
+          "m2_ibp",
+          "m2_trig_sub",
+          "m2_partial_frac",
+          "m2_volumes",
+          "m2_arc_apps",
+          "m2_improper",
+          "m2_param_polar",
+          "m2_sequences_series",
+          "m2_power_taylor"
+        ]
+      },
+      "elo": {
+        "type": "integer",
+        "minimum": 800
+      },
+      "mode_tags": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "taktik",
+            "boss",
+            "grader",
+            "nemesis",
+            "ironman"
+          ]
+        },
+        "minItems": 1
+      },
+      "prompt_latex": {
+        "type": "string",
+        "minLength": 1
+      },
+      "prompt_tr": {
+        "type": "string",
+        "minLength": 1
+      },
+      "prompt_ar": {
+        "type": "string",
+        "minLength": 1
+      },
+      "correct_method": {
+        "type": "string",
+        "minLength": 1
+      },
+      "method_options": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tr": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "tr",
+            "ar"
+          ],
+          "additionalProperties": false
+        },
+        "minItems": 2
+      },
+      "answer_type": {
+        "enum": [
+          "scalar",
+          "scalar_or_dne",
+          "expression",
+          "antiderivative",
+          "interval",
+          "converge_diverge"
+        ]
+      },
+      "canonical_expr": {
+        "type": "string",
+        "minLength": 1
+      },
+      "requires_plus_c": {
+        "type": "boolean"
+      },
+      "sample_components": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "points": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 8
+            }
+          },
+          "required": [
+            "points"
+          ],
+          "additionalProperties": false
+        },
+        "minItems": 0
+      },
+      "tolerance": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "maximum": 0.00001
+      },
+      "rubric_steps": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "tr": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "tr",
+            "ar"
+          ],
+          "additionalProperties": false
+        },
+        "minItems": 1
+      },
+      "solution_steps": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "latex": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tr": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "latex",
+            "tr",
+            "ar"
+          ],
+          "additionalProperties": false
+        },
+        "minItems": 1
+      },
+      "trap_data": {
+        "type": "object",
+        "properties": {
+          "has_trap": {
+            "type": "boolean"
+          },
+          "trap_line_index": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "trap_category": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reason_tr": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason_ar": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "has_trap",
+          "trap_line_index",
+          "trap_category",
+          "reason_tr",
+          "reason_ar"
+        ],
+        "additionalProperties": false
+      },
+      "hints": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "tr": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "tr",
+            "ar"
+          ],
+          "additionalProperties": false
+        },
+        "minItems": 1
+      }
+    },
+    "required": [
+      "id",
+      "course",
+      "topic_id",
+      "elo",
+      "mode_tags",
+      "prompt_latex",
+      "prompt_tr",
+      "prompt_ar",
+      "correct_method",
+      "method_options",
+      "answer_type",
+      "canonical_expr",
+      "requires_plus_c",
+      "sample_components",
+      "tolerance",
+      "rubric_steps",
+      "solution_steps",
+      "trap_data",
+      "hints"
+    ],
+    "additionalProperties": false
+  },
+  "minItems": 120
+}
