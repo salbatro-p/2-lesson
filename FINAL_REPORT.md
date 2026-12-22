@@ -1,3 +1,3 @@
 # Verification
 
-CI 51073550159: 106 tests passed (37 Python, 69 Vitest), build 1.61 s. First mobile practice vertical slice and Playwright test authored, CI pending. Uses generated preview bank, not certified release. No timer, persistence, complete game mode or APK. Browser test does not establish Android offline behavior.
+CI 51073997089 failed at runner isolation: Vitest discovered Playwright spec. 37 Python and 69 Vitest assertions passed; preview artifact uploaded. Fixed unit test discovery to src; revalidation pending. No browser acceptance or APK yet.
