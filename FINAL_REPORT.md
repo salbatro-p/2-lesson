@@ -1,3 +1,3 @@
 # Verification status
 
-CI 51069638677: 37 Python and 3 Vitest tests passed; TypeScript and Vite build passed (1.72 s). 138 candidates checked. Expanded grader and preview integration targets 276 variants and 414 records; new CI pending. Six targeted chain-rule/substitution factor traps authored. Broader diversity, linguistic review, release bank, gameplay and APK outstanding.
+CI 51070133910: 37 Python and 3 Vitest passed; production build 1.55 s. 138 candidates, 276 grader variants and 414 preview records checked. P02 safe AST evaluator and numerical sample comparator authored with 46 test cases, CI pending. Numerical sampling is not symbolic proof; domain handling and other answer types remain outstanding. P01 release not certified. No APK.
